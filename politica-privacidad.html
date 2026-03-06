@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HydraIA – Política de Privacidad</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+      color: #222;
+      line-height: 1.7;
+    }
+    h1 { color: #4A90E2; }
+    h2 { color: #2c6fba; border-bottom: 1px solid #dde; padding-bottom: 6px; margin-top: 36px; }
+    h3 { color: #333; }
+    a  { color: #4A90E2; }
+    table { border-collapse: collapse; width: 100%; margin: 16px 0; }
+    th, td { border: 1px solid #ccc; padding: 10px 14px; text-align: left; }
+    th { background: #f0f6ff; }
+    .highlight {
+      background: #f0f6ff;
+      border-left: 4px solid #4A90E2;
+      padding: 14px 18px;
+      border-radius: 4px;
+      margin: 20px 0;
+    }
+    .updated { color: #666; font-size: 0.9em; }
+  </style>
+</head>
+<body>
+
+<h1>HydraIA – Política de Privacidad</h1>
+<p class="updated"><strong>Fecha de entrada en vigor:</strong> 1 de marzo de 2026 &nbsp;|&nbsp; <strong>Última actualización:</strong> 7 de marzo de 2026</p>
+
+<p>
+  HydraIA ("nosotros" o "nuestro") se compromete a proteger tu privacidad.
+  Esta Política de Privacidad explica cómo recopilamos, usamos y protegemos la información
+  cuando utilizas nuestra aplicación móvil <strong>HydraIA</strong> (la "App").
+</p>
+<p>
+  Al usar HydraIA, aceptas las prácticas descritas en esta política.
+  Si no estás de acuerdo, por favor no uses la App.
+</p>
+
+<!-- ============================================================ -->
+<h2>1. Información que recopilamos</h2>
+
+<h3>1.1 Información que proporcionas directamente</h3>
+<table>
+  <thead>
+    <tr><th>Dato</th><th>Finalidad</th><th>Almacenamiento</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Peso corporal</td><td>Calcular tu meta de hidratación personalizada</td><td>En el dispositivo (SQLite)</td></tr>
+    <tr><td>Edad y género</td><td>Afinar la recomendación de hidratación</td><td>En el dispositivo (SQLite)</td></tr>
+    <tr><td>Nivel de actividad física</td><td>Ajustar el objetivo diario de agua</td><td>En el dispositivo (SQLite)</td></tr>
+    <tr><td>Registros de consumo de agua</td><td>Seguimiento del progreso de hidratación diaria</td><td>En el dispositivo (SQLite)</td></tr>
+    <tr><td>Tipos de bebida (agua, té, café)</td><td>Calcular el porcentaje de hidratación efectiva</td><td>En el dispositivo (SQLite)</td></tr>
+    <tr><td>Preferencias de recordatorios</td><td>Programar notificaciones personalizadas</td><td>En el dispositivo (SQLite)</td></tr>
+  </tbody>
+</table>
+<p>
+  <strong>Todos los datos anteriores se almacenan exclusivamente en tu dispositivo.</strong>
+  No los subimos a ningún servidor ni los compartimos con terceros,
+  salvo lo descrito en las Secciones 3 (Publicidad) y 4 (recomendaciones con IA).
+</p>
+
+<h3>1.2 Datos de ubicación (función Premium)</h3>
+<p>
+  Con tu permiso explícito, accedemos a tu ubicación aproximada
+  (<code>ACCESS_COARSE_LOCATION</code> / <code>ACCESS_FINE_LOCATION</code>)
+  únicamente para obtener las condiciones meteorológicas locales a través de la API de OpenWeatherMap.
+  Tus coordenadas se envían directamente a OpenWeatherMap y no se almacenan en nuestros servidores.
+  Puedes revocar el permiso de ubicación en cualquier momento desde los ajustes de tu dispositivo.
+</p>
+
+<h3>1.3 Datos de actividad física (función Premium – Health Connect)</h3>
+<div class="highlight">
+  <strong>Health Connect.</strong>
+  HydraIA se integra con Android Health Connect para leer los siguientes tipos de datos:
+  <ul>
+    <li><strong>ExerciseSession</strong> – tipo, hora de inicio/fin y duración de las sesiones de ejercicio</li>
+    <li><strong>Steps</strong> – recuento de pasos del día</li>
+    <li><strong>ActiveCaloriesBurned</strong> – calorías quemadas durante el ejercicio</li>
+  </ul>
+  Estos datos se usan <strong>exclusivamente para ajustar tu objetivo diario de hidratación</strong>
+  en función del esfuerzo físico realizado.
+  Se leen en el dispositivo, <strong>nunca se suben a nuestros servidores</strong>
+  y no se comparten con terceros.
+  Los datos de Health Connect se procesan localmente y se descartan tras calcular tu recomendación de hidratación.
+</div>
+<p>
+  También solicitamos el permiso <code>android.permission.ACTIVITY_RECOGNITION</code>,
+  que Android requiere para detectar actividad física. Este permiso se utiliza exclusivamente
+  junto con Health Connect para leer los datos de ejercicio descritos anteriormente.
+</p>
+
+<h3>1.4 Datos de compra y suscripción</h3>
+<p>
+  La gestión de suscripciones está a cargo de <strong>RevenueCat</strong>, un servicio de terceros.
+  RevenueCat procesa tu recibo de compra y devuelve a la App el estado de tu suscripción.
+  No almacenamos datos de tarjeta ni información de facturación.
+  Consulta la <a href="https://www.revenuecat.com/privacy" target="_blank">Política de Privacidad de RevenueCat</a>.
+</p>
+
+<!-- ============================================================ -->
+<h2>2. Cómo usamos tu información</h2>
+
+<table>
+  <thead>
+    <tr><th>Finalidad</th><th>Datos utilizados</th><th>Base legal</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Mostrar tu progreso diario de hidratación</td>
+      <td>Registros de agua, perfil de usuario</td>
+      <td>Ejecución del contrato (funcionalidad de la App)</td>
+    </tr>
+    <tr>
+      <td>Generar recomendaciones con IA (Premium)</td>
+      <td>Peso, actividad, clima, ejercicio – anonimizados</td>
+      <td>Consentimiento</td>
+    </tr>
+    <tr>
+      <td>Enviar recordatorios inteligentes (Premium)</td>
+      <td>Hora del día, clima, nivel de actividad</td>
+      <td>Consentimiento</td>
+    </tr>
+    <tr>
+      <td>Proporcionar contexto meteorológico (Premium)</td>
+      <td>Ubicación aproximada</td>
+      <td>Consentimiento</td>
+    </tr>
+    <tr>
+      <td>Ajustar la meta de hidratación según el ejercicio (Premium)</td>
+      <td>Health Connect: ExerciseSession, Steps, ActiveCaloriesBurned</td>
+      <td>Consentimiento</td>
+    </tr>
+    <tr>
+      <td>Gestionar tu suscripción</td>
+      <td>Recibo de compra a través de RevenueCat</td>
+      <td>Ejecución del contrato</td>
+    </tr>
+    <tr>
+      <td>Mostrar publicidad en banner (versión gratuita)</td>
+      <td>ID de publicidad del dispositivo, uso de la App – recopilado por Google AdMob</td>
+      <td>Interés legítimo / Consentimiento (cuando sea necesario)</td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- ============================================================ -->
+<h2>3. Publicidad (versión gratuita)</h2>
+
+<p>
+  La versión gratuita de HydraIA muestra publicidad en banner servida por
+  <strong>Google AdMob</strong> (Google LLC). AdMob puede recopilar automáticamente
+  la siguiente información para mostrar anuncios relevantes:
+</p>
+<ul>
+  <li>Identificadores del dispositivo (ID de publicidad de Android / GAID)</li>
+  <li>Dirección IP (usada para inferir el país o región aproximada)</li>
+  <li>Datos de uso de la App e interacción con anuncios</li>
+  <li>Información del dispositivo (modelo, versión del SO, idioma)</li>
+</ul>
+<p>
+  La recopilación de datos por parte de AdMob se rige por la
+  <a href="https://policies.google.com/privacy" target="_blank">Política de Privacidad de Google</a>.
+  Puedes desactivar la publicidad personalizada en cualquier momento desde los ajustes de tu dispositivo:
+  <em>Ajustes → Google → Anuncios → Eliminar ID de publicidad</em> (Android 12+) o
+  <em>Ajustes → Google → Anuncios → Inhabilitar la personalización de anuncios</em> (versiones anteriores).
+</p>
+<p>
+  Los anuncios se muestran <strong>solo a usuarios gratuitos</strong>. Los suscriptores Premium no ven anuncios
+  y el SDK de AdMob no está activo en sus sesiones.
+  Los datos de Health Connect y la información personal de salud <strong>nunca</strong> se utilizan con fines publicitarios.
+</p>
+
+<!-- ============================================================ -->
+<h2>4. Recomendaciones con IA y APIs de terceros</h2>
+
+<h3>4.1 API de DeepSeek (Premium)</h3>
+<p>
+  Para generar recomendaciones de hidratación personalizadas, enviamos datos anonimizados
+  (rango de peso, nivel de actividad, temperatura, duración del ejercicio) a la
+  <strong>API de DeepSeek</strong>. Nunca se envía información identificable (nombre, correo,
+  ubicación exacta) a DeepSeek. La respuesta se almacena en caché en el dispositivo
+  hasta 24 horas y no se conserva en servidores externos.
+  Consulta la <a href="https://www.deepseek.com/privacy" target="_blank">Política de Privacidad de DeepSeek</a>.
+</p>
+
+<h3>4.2 API de OpenWeatherMap (Premium)</h3>
+<p>
+  Tus coordenadas aproximadas se envían a OpenWeatherMap para obtener las condiciones
+  meteorológicas actuales. OpenWeatherMap no recibe ningún otro dato del usuario.
+  Consulta la <a href="https://openweathermap.org/privacy-policy" target="_blank">Política de Privacidad de OpenWeatherMap</a>.
+</p>
+
+<!-- ============================================================ -->
+<h2>5. Health Connect – Declaraciones específicas</h2>
+
+<div class="highlight">
+  <p>El uso de datos de Health Connect por parte de HydraIA cumple con la
+  <a href="https://developer.android.com/health-and-fitness/guides/health-connect/publish/data-policy" target="_blank">Política de Permisos de Health Connect</a>.</p>
+  <ul>
+    <li>El acceso a Health Connect es de <strong>solo lectura</strong>. Nunca escribimos datos en Health Connect.</li>
+    <li>Los datos de Health Connect se usan únicamente dentro de la App para calcular ajustes de hidratación.</li>
+    <li>Los datos de Health Connect <strong>nunca se venden, alquilan ni comparten</strong> con anunciantes u otros terceros.</li>
+    <li>Los datos de Health Connect <strong>no se transfieren</strong> a ningún servidor externo.</li>
+    <li>No utilizamos datos de Health Connect para publicidad, análisis ni ningún propósito ajeno al seguimiento de hidratación dentro de la App.</li>
+    <li>El acceso a Health Connect requiere tu consentimiento explícito a través del diálogo de permisos de Health Connect. Puedes revocar el acceso en cualquier momento desde la aplicación Health Connect en tu dispositivo.</li>
+  </ul>
+</div>
+
+<!-- ============================================================ -->
+<h2>6. Retención de datos</h2>
+<p>
+  Todos los datos personales (registros de agua, perfil de usuario) se almacenan
+  localmente en tu dispositivo y se conservan hasta que desinstales la App o
+  borres manualmente los datos de la aplicación.
+  No mantenemos copias de tus datos en servidores externos.
+</p>
+
+<!-- ============================================================ -->
+<h2>7. Seguridad de los datos</h2>
+<p>
+  Tus datos se almacenan en una base de datos SQLite local en tu dispositivo,
+  protegida por el aislamiento de aplicaciones de Android.
+  Las solicitudes de red a APIs externas usan cifrado HTTPS/TLS.
+  No transmitimos tu perfil personal a ningún servidor.
+</p>
+
+<!-- ============================================================ -->
+<h2>8. Tus derechos</h2>
+<p>Dependiendo de tu jurisdicción, puedes tener derecho a:</p>
+<ul>
+  <li><strong>Acceso</strong> – conocer los datos que la App almacena sobre ti (guardados localmente en tu dispositivo).</li>
+  <li><strong>Eliminación</strong> – borrar todos los datos desinstalando la App o limpiando los datos de la aplicación en los ajustes de Android.</li>
+  <li><strong>Retirada del consentimiento</strong> – revocar los permisos de ubicación o Health Connect en cualquier momento desde los ajustes del dispositivo.</li>
+  <li><strong>Portabilidad</strong> – exportar tu historial de hidratación (función Premium) en formato CSV.</li>
+</ul>
+
+<!-- ============================================================ -->
+<h2>9. Privacidad de menores</h2>
+<p>
+  HydraIA no está dirigida a menores de 13 años.
+  No recopilamos conscientemente información personal de niños menores de 13 años.
+  Si crees que un menor nos ha proporcionado información personal, contáctanos
+  y tomaremos las medidas necesarias para eliminarla.
+</p>
+
+<!-- ============================================================ -->
+<h2>10. Cambios en esta política</h2>
+<p>
+  Podemos actualizar esta Política de Privacidad ocasionalmente.
+  Te notificaremos cualquier cambio significativo actualizando la fecha de "Última actualización"
+  y, cuando sea necesario, mostrando un aviso dentro de la App.
+  El uso continuado de la App tras los cambios implica tu aceptación de la política actualizada.
+</p>
+
+<!-- ============================================================ -->
+<h2>11. Contacto</h2>
+<p>
+  Si tienes preguntas o dudas sobre esta Política de Privacidad o nuestras prácticas de datos,
+  contáctanos en:<br/>
+  <strong>Correo electrónico:</strong> <a href="mailto:hydraiaapp@gmail.com">hydraiaapp@gmail.com</a>
+</p>
+
+<hr/>
+<p class="updated">
+  HydraIA &copy; 2026. Todos los derechos reservados.<br/>
+  Esta política se aplica a la versión Android de HydraIA (com.hydraia.app).
+</p>
+
+</body>
+</html>
